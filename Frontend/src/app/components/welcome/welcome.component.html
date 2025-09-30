@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome Dashboard | Mayur Mali</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="welcome.component.css" />
+  </head>
+  <body>
+    <!-- Header Bar -->
+    <header class="header-bar">
+      <div class="logo">Welcome</div>
+      <nav class="nav-links">
+        <a href="/welcome">Home</a>
+        <a href="/login">Login</a>
+        <a routerLink="/register">Register</a>
+      </nav>
+    </header>
+
+    <!-- Welcome Content -->
+    <div class="dashboard-container">
+      <div class="dashboard-card">
+        <h1>Welcome to Your Dashboard</h1>
+        <p>This is your central hub. Use the navigation bar to explore.</p>
+        <a href="/dashboard" class="dashboard-btn">Get Started</a>
+      </div>
+    </div>
+  </body>
+</html>

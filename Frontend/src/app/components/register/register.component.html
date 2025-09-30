@@ -1,0 +1,48 @@
+<!-- Header Bar -->
+<header class="header-bar">
+  <div class="logo">Register</div>
+  <nav class="nav-links">
+    <a routerLink="/welcome">Home</a>
+    <a routerLink="/login">Login</a>
+    <a routerLink="/register" class="active">Register</a>
+  </nav>
+</header>
+
+<!-- Registration Form -->
+<div class="register-container">
+  <form [formGroup]="employee" (ngSubmit)="register()" class="register-form">
+    <h2>Create Your Account</h2>
+
+    <span>Use your email for registration</span>
+
+    <!-- Name -->
+    <input type="text" class="form-control" id="username" placeholder="Enter Name" formControlName="name"/>
+    <small *ngIf="employee.get('name')?.touched && employee.get('name')?.hasError('required')">
+      Name is required.
+    </small>
+
+    <!-- Email -->
+    <input type="email" class="form-control" id="email" placeholder="Enter Email" formControlName="email"/>
+    <small *ngIf="employee.get('email')?.touched && employee.get('email')?.hasError('required')">
+      Email is required.
+    </small>
+    <small *ngIf="employee.get('email')?.touched && employee.get('email')?.hasError('email')">
+      Enter a valid email address.
+    </small>
+
+    <!-- Password -->
+    <input type="password" class="form-control" id="password" placeholder="Enter Password" formControlName="password"/>
+    <small *ngIf="employee.get('password')?.touched && employee.get('password')?.hasError('required')">
+      Password is required.
+    </small>
+    <small *ngIf="employee.get('password')?.touched && employee.get('password')?.hasError('minlength')">
+      Password must be at least 8 characters.
+    </small>
+
+    <button type="submit" class="btn btn-success w-100" [disabled]="employee.invalid">Register</button>
+    <p class="note">
+      Already have an account? <a routerLink="/login">Login here</a>
+    </p>
+  </form>
+</div>
+<app-footer></app-footer>

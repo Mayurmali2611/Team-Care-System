@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="dashboard.component.css"/>
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="header-bar">
+    <div class="logo">Dashboard</div>
+    <nav class="nav-links">
+      <a href="/welcome">Home</a>
+      <a (click)="logout()">Logout</a>
+      <a href="/register">Register</a>
+    </nav>
+  </header>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <ul class="sidebar-menu">
+      <li><a href="/all-info" class="sidebar-btn logout-btn">All Info</a></li>
+      <li><a href="/profile" class="sidebar-btn logout-btn">Profile</a></li>
+      <li><a href="/attendance" class="sidebar-btn logout-btn">Attendance</a></li>
+      <li><a href="/performance" class="sidebar-btn logout-btn">Performance</a></li>
+      <li><a href="/notifications" class="sidebar-btn logout-btn">Notifications</a></li>
+      <li><a href="/settings" class="sidebar-btn logout-btn">Settings</a></li>
+      <li><a href="/policies" class="sidebar-btn logout-btn">Company Policies</a></li>
+    </ul>
+  </div>
+
+  <!-- Dashboard Main Container -->
+  <div class="container">
+    <div class="dashboard-body">
+      <h2>Welcome to the Dashboard</h2>
+      <ul class="list-group list-group-flush mb-3">
+        <li>View and update personal profile details</li><br>
+        <li>Access attendance and working hours reports</li><br>
+        <li>Track weekly or monthly performance</li><br>
+        <li>Receive notifications and messages from HR or Admin</li><br>
+        <li>Change password or update security preferences via settings</li><br>
+        <li>Review company policies and latest announcements</li><br>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
